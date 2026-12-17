@@ -11,14 +11,3 @@ API: POST /api/auth/login, GET /api/dashboard, GET/POST/PUT/DELETE para locales,
 
 No se incluyen contraseñas, node_modules ni artefactos compilados. El código está preparado para el contrato de API descrito; ejecutar compilación y pruebas contra el backend local antes de entregar.
 
-## Versión 2.0 (actualización)
-- Login: botón Ver/Ocultar contraseña; no modifica el mecanismo de autenticación.
-- Panel: ingresos efectivamente pagados en los últimos seis meses, distribución de ocupación, porcentaje de mensualidades cobradas por cantidad, próximos pagos y contratos activos. Las métricas provienen de los endpoints existentes; meses sin registros muestran cero.
-- Filtros por estado y búsqueda de registros.
-- Inquilinos y contratos: botón PDF por fila y acceso directo tras guardar. Los PDF se generan localmente, sin nuevas dependencias ni nuevos endpoints. El contrato es una simulación académica sin validez como contrato firmado; no inventa los datos del arrendador.
-- Para actualizar una instalación existente: detener `npm.cmd start` con Ctrl+C, copiar `src/app/app.component.ts`, `src/app/app.component.html`, `src/app/pdf.ts` y `src/styles.css` sobre las rutas equivalentes del frontend existente. Conservar `node_modules` y `package-lock.json`. Ejecutar `npm.cmd start` y comprobar login, gráficos, CRUD y PDF. No cambiar backend ni base de datos.
-
-## Versión 3.0 — rediseño visual
-- Identidad arquitectónica original: marca lineal de edificios, tipografía editorial, paleta marfil y terracota, navegación horizontal, inicio de sesión con ilustración vectorial, panel financiero reordenado, tablas y formularios renovados.
-- Se conservan los endpoints, la autenticación JWT, el almacenamiento en MySQL, los cuatro CRUD, los filtros, las reglas de negocio y la descarga de PDF de la versión 2.0. Los PDF conservan su contenido y adoptan la nueva paleta.
-- Actualización de una instalación V2: detener Angular con Ctrl+C y reemplazar la carpeta `src` completa con la de este proyecto. Conservar las dependencias instaladas. Si se extrae como proyecto nuevo, ejecutar `npm.cmd install` y luego `npm.cmd start`. El backend no requiere cambios.
