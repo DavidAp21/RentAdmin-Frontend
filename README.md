@@ -9,5 +9,5 @@ Requiere Node.js compatible con Angular 21 (22.12+ dentro de 22.x o 24.x recomen
 
 API: POST /api/auth/login, GET /api/dashboard, GET/POST/PUT/DELETE para locales, inquilinos, contratos y pagos. Token Bearer almacenado en sessionStorage. Al cerrar sesión se elimina el token del navegador. La autorización y validación de negocio pertenecen al backend. Los contratos cerrados no se editan; los errores del servidor se muestran en pantalla.
 
-No se incluyen contraseñas, node_modules ni artefactos compilados. El código está preparado para el contrato de API descrito; ejecutar compilación y pruebas contra el backend local antes de entregar.
+No se incluyen contraseñas, node_modules ni artefactos compilados. El código está preparado para el contrato de API descrito; ejecutar compilación y pruebas contra el backend local.
 
